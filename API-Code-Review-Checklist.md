@@ -1,6 +1,3 @@
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-
-
  - #### Common
     - [ ] Proper naming conventions followed on variables, classes, definitions etc.
     - [ ] Proper logging levels are used in the code 
