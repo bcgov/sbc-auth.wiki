@@ -6,14 +6,14 @@
     - [ ] Conform to http semantics
     - [ ] Proper filtering and pagination is provided for large amounts of data
  - #### Code structure
-    - [ ] Routes is used for request payload processing, validations, response codes, messages etc.
+    - [ ] Resources is used for request payload processing, validations, response codes, messages etc.
     - [ ] Service is used for business logic, 3rd party communication management. Maintains proper folder structure.
     - [ ] Model is used for database models.
     - [ ] Schemas is used for json schema
     - [ ] Util contains commonly used utility functions, constants
  - #### Test Cases
     - [ ] Unit test cases with happy and sad path for service, model (?) layers
-    - [ ] Endpoints test cases with happy and sad path for routes
+    - [ ] Endpoints test cases with happy and sad path for resources
     - [ ] Mocking of services (mainly 3rd party dependencies) provided if applicable
     - [ ] Postman collection tests provided for endpoints with happy path
  - #### Code Quality
