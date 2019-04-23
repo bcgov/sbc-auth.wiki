@@ -1,5 +1,10 @@
  - #### Common
     - [ ] Proper naming conventions followed on variables, classes, definitions etc.
+* Module names should be lowercase with underscores instead of spaces. (And should be valid module names for importing.)
+* Variable names and function/method names should also be lowercase with underscores to separate words.
+* Class names should be CamelCase (uppercase letter to start with, words run together, each starting with an uppercase letter).
+* Module constants should be all uppercase.
+
     - [ ] Proper logging levels are used in the code 
  - #### REST 
     - [ ] Endpoints follows agreed pattern and organized around resources
